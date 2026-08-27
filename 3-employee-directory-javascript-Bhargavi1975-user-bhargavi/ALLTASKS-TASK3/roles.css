@@ -1,0 +1,396 @@
+
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.875rem;
+    margin-top: 1.25rem;
+}
+
+.role-card {
+    background: white;
+    border: 0.0625rem solid #b9b2b2;
+    border-radius: 0.5rem;
+    padding: 1.125rem;
+    box-shadow: 0px 0.125rem 0.5rem rgba(0, 0, 0, 0.05);
+}
+
+.role-card .role-card-h3 {
+    font-size: 0.9375rem;
+}
+
+
+.add-btn {
+    background: #e65b5b;
+    color: white;
+    border: none;
+    padding: 0.625rem 1rem;
+    border-radius: 0.375rem;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    cursor: pointer;
+}
+.role-top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.9375rem;
+}
+
+.edit-icon {
+    width: 1.25rem;
+    cursor: pointer;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.625rem;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.8125rem;
+    color: #666;
+}
+
+.right {
+    font-size: 0.8125rem;
+    color: #666;
+    display: flex;
+}
+
+.employees{
+    display: flex;
+    align-items: center;
+}
+
+.employees .empi-img{
+    width: 1.0625rem;
+    height: 1.0625rem;
+    border-radius: 50%;
+    border: 0.125rem solid white;
+    margin-left: -0.75rem;
+    object-fit: cover;
+}
+
+.employees .empi-img:first-child {
+    margin-left: 0;
+}
+
+.extra-count {
+    width: 1.375rem;
+    height: 22px;
+    border-radius: 50%;
+    background: white;
+    border: 0.125rem solid white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.625rem;
+    margin-left: -0.75rem;
+    color: #555;
+}
+
+.view-link {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0.625rem;
+    font-size: 0.8125rem;
+}
+
+.view-link .view-link-a {
+    text-decoration: none;
+    color: #777;
+}
+
+.roles-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:0 0.625rem;
+    margin-bottom: 1.25rem;
+}
+
+.roles-title .roles-title-h2 {
+    font-size: 1.25rem;
+    color: #617181;
+}
+
+.roles-title .roles-title-p {
+    font-size: 0.8125rem;
+    color: #777;
+}
+
+
+
+.filter-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4375rem 0.75rem;
+    margin-top: 0.9375rem;
+    background: #FDF2F2;
+    border: 0.0625rem solid #f5b2a9;
+    border-radius: 0.5rem;
+}
+
+.filter-left {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.filter-box {
+    display: flex;
+    align-items: center;
+    gap: 0.3125rem;
+    height: 2.25rem;
+    padding: 0 0.4375rem;
+    font-size: 0.875rem;
+    color: #555;
+}
+
+
+.filter-dropdown {
+    height: 2.25rem;
+    padding: 0 0.75rem;
+    border: 0.0625rem solid #f5b2a9;
+    border-radius: 0.375rem;
+    background: white;
+    font-size: 0.875rem;
+    color: #555;
+    width: 6.30rem;
+}
+
+.filter-box .filter-box-span {
+    color: #e65b5b;
+}
+
+.sort {
+    width: 1rem;
+    height: 1rem;
+    filter: invert(38%) sepia(92%) saturate(3500%) hue-rotate(330deg);
+}
+
+
+.add-role-btn {
+    background: #F44848;
+    color: white;
+    border: none;
+    padding: 0.625rem 0.625rem;
+    border-radius: 0.375rem;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    height: 2.125rem;
+    font-size: 0.875rem;
+}
+.filter-right {
+    display: flex;
+    gap: 0.625rem;
+}
+
+.alpha-box {
+    font-size: 0.75rem;
+    color: gray;
+    font-weight: 100;
+}
+
+.reset-btn {
+    height: 1.875rem;
+    padding: 0 0.75rem;
+    background: white;
+    border: 0.09375rem solid #ff6b5a;
+    color: #ff6b5a;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    letter-spacing: 0.0625rem;
+}
+
+.apply-btn {
+    height: 1.875rem;
+    padding: 0 1rem;
+    border: none;
+    background: #F44848;
+    color: white;
+    border-radius: 0.375rem;
+    cursor: pointer;
+}
+
+
+.filter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+}
+
+.filter-left {
+    display: flex;
+    gap: 0.625rem;
+}
+
+/* Popup Same As Employee Form */
+.popup {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 500;
+}
+
+.popup-content {
+    width: 430px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    animation: fadeIn 0.2s ease;
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.close-btn {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    height: 38px;
+    margin-top: 5px;
+    padding: 6px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.small-btn {
+    margin-top: 8px;
+    padding: 6px 12px;
+    background: #ff6b5a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.popup-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 15px;
+}
+
+.save-btn {
+    background: #ff6b5a;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+}
+
+.cancel-btn {
+    margin-right: 10px;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    background: #ccc;
+}
+
+.no-scroll {
+    overflow: hidden;
+}
+
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: white;
+  border: 0.0625rem solid #ccc;
+  padding: 0.5rem;
+  margin-top: 0.3125rem;
+  border-radius: 0.375rem;
+  z-index: 100;
+}
+
+.dropdown-menu label {
+  display: block;
+  margin-bottom: 0.3125rem;
+}
+.custom-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.dropdown-icon {
+    width: 0.625rem;
+    opacity: 0.5;
+}
+.filter-item{
+    position:relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.multi-dropdown {
+    position: absolute;
+    top:100%;
+    left:0;
+    background: white;
+    border: 0.0625rem solid #ccc;
+    padding: 0.625rem;
+    margin-top: 0.3125rem;
+    z-index: 1000;
+    width: max-content;
+    white-space: nowrap;
+    font-size: 0.875rem;
+    color: #6B7280;
+   
+}
+.multi-dropdown label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem; 
+    cursor: pointer;
+    margin-bottom: 0.3125rem;
+}
+
+
+
+
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #28a745;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+  z-index: 999999999999999;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+  transform: translateY(-10px);
+}
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}

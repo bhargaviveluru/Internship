@@ -1,0 +1,112 @@
+[
+  {
+    "Id": 1,
+    "Name": "IT",
+    "LocationId": 1
+  },
+  {
+    "Id": 2,
+    "Name": "HR",
+    "LocationId": 1
+  },
+  {
+    "Id": 3,
+    "Name": "Finance",
+    "LocationId": 1
+  },
+  {
+    "Id": 4,
+    "Name": "Sales",
+    "LocationId": 1
+  },
+  {
+    "Id": 5,
+    "Name": "Support",
+    "LocationId": 1
+  },
+
+  {
+    "Id": 6,
+    "Name": "IT",
+    "LocationId": 2
+  },
+  {
+    "Id": 7,
+    "Name": "HR",
+    "LocationId": 2
+  },
+  {
+    "Id": 8,
+    "Name": "Finance",
+    "LocationId": 2
+  },
+  {
+    "Id": 9,
+    "Name": "Marketing",
+    "LocationId": 2
+  },
+  {
+    "Id": 10,
+    "Name": "Operations",
+    "LocationId": 2
+  },
+
+  {
+    "Id": 11,
+    "Name": "IT",
+    "LocationId": 3
+  },
+  {
+    "Id": 12,
+    "Name": "HR",
+    "LocationId": 3
+  },
+  {
+    "Id": 13,
+    "Name": "Finance",
+    "LocationId": 3
+  },
+  {
+    "Id":14,
+    "Name": "Support",
+    "LocationId": 3
+  },
+  {
+    "Id": 15,
+    "Name": "Admin",
+    "LocationId": 3
+  },
+
+  {
+    "Id": 16,
+    "Name": "IT",
+    "LocationId": 4
+  },
+  {
+    "Id": 17,
+    "Name": "HR",
+    "LocationId": 4
+  },
+  {
+    "Id": 18,
+    "Name": "Finance",
+    "LocationId": 4
+  },
+  {
+    "Id": 19,
+    "Name": "Sales",
+    "LocationId": 4
+  },
+  {
+    "Id": 20,
+    "Name": "Operations",
+    "LocationId": 4
+  },
+
+  {
+    "Id": 22,
+    "Name": "IT",
+    "LocationId": 4
+  }
+]
+ 

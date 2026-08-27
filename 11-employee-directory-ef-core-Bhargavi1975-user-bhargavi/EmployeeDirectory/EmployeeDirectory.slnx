@@ -1,0 +1,21 @@
+<Solution>
+  <Folder Name="/BLL/">
+    <Project Path="EmployeeDirectory.BLL/EmployeeDirectory.BLL.csproj" />
+  </Folder>
+  <Folder Name="/DAL/">
+    <Project Path="EmployeeDirectory.DAL/EmployeeDirectory.DAL.csproj" />
+  </Folder>
+  <Folder Name="/Data/">
+    <Project Path="Data/EmployeeDirectory.Data.csproj" Id="3a7a103a-6452-49d7-9156-3705f881828c" />
+  </Folder>
+  <Folder Name="/Models/">
+    <Project Path="EmployeeDirectory.Entities/EmployeeDirectory.Entities.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="EmployeeDirectory.UI/EmployeeDirectory.UI.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Feedback.txt" />
+  </Folder>
+</Solution>

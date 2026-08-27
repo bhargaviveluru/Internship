@@ -1,0 +1,16 @@
+# Ignore build outputs
+[Bb]in/
+[Oo]bj/
+
+# Ignore Visual Studio local settings
+.vs/
+.Visual Studio
+# Ignore user-specific IDE settings
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore sensitive configuration files (uncomment if needed)
+# appsettings.Development.json
+# secrets.json

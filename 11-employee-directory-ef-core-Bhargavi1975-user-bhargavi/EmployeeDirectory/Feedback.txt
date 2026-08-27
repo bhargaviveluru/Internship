@@ -1,0 +1,20 @@
+              Task-10-Review Feedback -(26/6/2026)
+1)Open database connection just before executing.
+2)Maintain consistency throughout the repository layer.
+3)Remove extra spaces
+ 
+                                                         
+                                                         
+                                      Task-10-Review Feedback -(29/6/2026)
+1)Use console tables  in employee menu and role menu.
+2)change user displaying text in edit employee for department and role options
+3)In Add employee at save employee option clicking no option should directed to again confirm options
+4)Connection string is repeating in every repository make it common.
+ 
+                                               
+                                   Task-10-Review Feedback -(30/6/2026) 
+1)Change method names in repository.
+2)Use appsetting.json for storing connectionstring.
+3)Remove all warning .
+4)change the return type for delete function.
+

@@ -1,0 +1,19 @@
+                                      12th may Task review feedback
+1)Implemented validations in edit option.
+2)In edit form user should only select from existing option
+3)Put interface in seperate folder for UI
+4)In add employee ,should have menu options for performing actions like step back, go-back, save and options according to requirment.
+5)use Enums with switch cases
+6)use Dtos
+7)display all fields according to the instructions
+8)email should be unique ,put email already existed if it has present already.
+9)In rolemenu, for add role option it should follow the oder in such a way location followed by existing options and add option in same way for department and roles ,role should not be selected ,it should be added.
+
+                           13th may review feedback points:
+ 
+1.Fix issue in email field in validations and make sure all functionalities are working properly and code is working properly according to the valid rules.
+2.Make sure jobtitle in rolemenu and jobtile in employee working properly. Make validations while adding roles title into employees title.
+3.Mobile number is not required field.
+4)Print user message when click on displayall employee menu options
+5)Add go back option for edit
+6)Joing date should be bigger than DOB

@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="employee.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="layout">
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-top">
+                <div class="logo-row">
+                    <img src="left-side section/TezoLogo.png" class="logo" id="mainLogo">
+                    <label for="toggle-sidebar" class="toggle-btn">
+                        <img src="left-side section/handle.png" class="collapse" id="collapseBtn">
+                    </label>
+                </div>
+                <p class="section-title">ALL</p>
+
+                <a href="index.html" class="menu-item">
+                    <img src="left-side section/Dashboard.svg" class="menu-item-img">
+                    <span>Dashboard</span>
+                </a>
+                <a href="employee.html" class="menu-item active">
+                    <img src="left-side section/Employees.svg" class="menu-item-img">
+                    <span>Employees</span>
+                </a>
+                <p class="section-title">ROLE / USER MANAGEMENT</p>
+                <a href="roles.html" class="menu-item ">
+                    <img src="left-side section/Roles.svg" class="menu-item-img">
+                    <span>Roles</span>
+                    <img src="left-side section/chevron-right.svg" class="menu-arrow">
+
+                </a>
+                <a href="access.html" class="menu-item ">
+                    <img src="left-side section/assign user.svg" class="menu-item-img">
+                    <span>Access rights</span>
+                    <img src="left-side section/chevron-right.svg" class="menu-arrow">
+
+                </a>
+            </div>
+            <div class="update-box">
+
+                <p class="update-title">Install new update 2.3.1A</p>
+
+                <p class="update-text">
+                    Allow to launch the new update for the AD application
+                </p>
+
+                <div class="update-buttons">
+                    <button class="dismiss">Dismiss</button>
+                    <button class="accept">Accept</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="main">
+            <div class="header">
+
+                <div class="search-box">
+                    <img src="header/bx-search.png">
+                    <input type="text" placeholder="Search" class="search-box-input">
+                </div>
+                <div class="header-right">
+
+                    <img src="header/Language.svg">
+                    <img src="header/Categories.svg">
+                    <img src="header/Mode.svg">
+                    <img src="header/Notifications.svg">
+
+                    <div class="profile-select">
+                        <img src="emp-images/p2.webp" class="profile-select-img">
+                        <div class="profile-text">
+                            <p class="profile-title">Jhon </p>
+                            <span class="profile-heading">Admin</span>
+                        </div>
+
+                        <select class="profile-options">
+                            <option selected disabled></option>
+
+                            <option>Profile</option>
+                            <option>Settings</option>
+                            <option>Logout</option>
+                        </select>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+            <div class="main-content">
+                <div class="employee-header">
+                    <div>
+                        <h3 class="employee-heading">Employees</h3>
+                        <p class="employee-paratag">Find all of your company's employee accounts and their associated
+                            roles.</p>
+                    </div>
+                    <div class="employee-actions">
+
+                        <button class="export-btn">
+                            <img src="emp-images/Export.svg" class="export-btn-img">
+                            EXPORT
+                        </button>
+
+                        <button class="add-btn" id="addEmployeeBtn">
+                            <img src="emp-images/Add.svg">
+                            ADD EMPLOYEE
+                        </button>
+
+                    </div>
+
+                </div>
+                <div class="alphabet-filter">
+                    <label class="filter-icon" id="filterBtn">
+                        <img src="emp-images/filter1.jpg" class="filter-icon-img" id="filterIcon">
+                    </label>
+
+                    <input type="radio" name="alpha" id="a" class="filtersection-input">
+                    <label for="a" class="alpha-box">A</label>
+
+                    <input type="radio" name="alpha" id="b" class="filtersection-input">
+                    <label for="b" class="alpha-box">B</label>
+
+                    <input type="radio" name="alpha" id="c" class="filtersection-input">
+                    <label for="c" class="alpha-box">C</label>
+
+                    <input type="radio" name="alpha" id="d" class="filtersection-input">
+                    <label for="d" class="alpha-box">D</label>
+
+                    <input type="radio" name="alpha" id="e" class="filtersection-input">
+                    <label for="e" class="alpha-box">E</label>
+
+                    <input type="radio" name="alpha" id="f" class="filtersection-input">
+                    <label for="f" class="alpha-box">F</label>
+
+                    <input type="radio" name="alpha" id="g" class="filtersection-input">
+                    <label for="g" class="alpha-box">G</label>
+
+                    <input type="radio" name="alpha" id="h" class="filtersection-input">
+                    <label for="h" class="alpha-box">H</label>
+
+                    <input type="radio" name="alpha" id="i" class="filtersection-input">
+                    <label for="i" class="alpha-box">I</label>
+
+                    <input type="radio" name="alpha" id="j" class="filtersection-input">
+                    <label for="j" class="alpha-box">J</label>
+
+                    <input type="radio" name="alpha" id="k" class="filtersection-input">
+                    <label for="k" class="alpha-box">K</label>
+
+                    <input type="radio" name="alpha" id="l" class="filtersection-input">
+                    <label for="l" class="alpha-box">L</label>
+
+                    <input type="radio" name="alpha" id="m" class="filtersection-input">
+                    <label for="m" class="alpha-box">M</label>
+
+                    <input type="radio" name="alpha" id="n" class="filtersection-input">
+                    <label for="n" class="alpha-box">N</label>
+
+                    <input type="radio" name="alpha" id="o" class="filtersection-input">
+                    <label for="o" class="alpha-box">O</label>
+
+                    <input type="radio" name="alpha" id="p" class="filtersection-input">
+                    <label for="p" class="alpha-box">P</label>
+
+                    <input type="radio" name="alpha" id="q" class="filtersection-input">
+                    <label for="q" class="alpha-box">Q</label>
+
+                    <input type="radio" name="alpha" id="r" class="filtersection-input">
+                    <label for="r" class="alpha-box">R</label>
+
+                    <input type="radio" name="alpha" id="s" class="filtersection-input">
+                    <label for="s" class="alpha-box">S</label>
+
+                    <input type="radio" name="alpha" id="t" class="filtersection-input">
+                    <label for="t" class="alpha-box">T</label>
+
+                    <input type="radio" name="alpha" id="u" class="filtersection-input">
+                    <label for="u" class="alpha-box">U</label>
+
+                    <input type="radio" name="alpha" id="v" class="filtersection-input">
+                    <label for="v" class="alpha-box">V</label>
+
+                    <input type="radio" name="alpha" id="w" class="filtersection-input">
+                    <label for="w" class="alpha-box">W</label>
+
+                    <input type="radio" name="alpha" id="x" class="filtersection-input">
+                    <label for="x" class="alpha-box">X</label>
+
+                    <input type="radio" name="alpha" id="y" class="filtersection-input">
+                    <label for="y" class="alpha-box">Y</label>
+
+                    <input type="radio" name="alpha" id="z" class="filtersection-input">
+                    <label for="z" class="alpha-box">Z</label>
+
+                </div>
+                <div class="filter-container">
+                    <div class="filter-left">
+                        <div class="filter-box">
+                            <span class="filter-box-span">Filter</span>
+                            <img src="emp-images/sort.svg" class="sort">
+                        </div>
+
+                        <div class="filter-item">
+                            <div class="filter-dropdown custom-box" id="statusBox">
+                                <span id="statusText">Status</span>
+                                <img src="emp-images/iconify-dropdown.svg" class="dropdown-icon">
+                            </div>
+
+                            <div class="multi-dropdown" id="statusDropdown" style="display:none;">
+                                <label><input type="checkbox" value="Active"> Active</label>
+                                <label><input type="checkbox" value="Inactive"> Inactive</label>
+                                <label><input type="checkbox" value="N/A">N/A</label>
+                             
+                            </div>
+                        </div>
+
+                        <div class="filter-item">
+                            <div class="filter-dropdown custom-box" id="locationBox">
+                                <span id="locationText">Location</span>
+                                <img src="emp-images/iconify-dropdown.svg" class="dropdown-icon">
+                            </div>
+
+                            <div class="multi-dropdown" id="locationDropdown" style="display:none;">
+                                <label><input type="checkbox" value="Hyderabad"> Hyderabad</label>
+                                <label><input type="checkbox" value="Chennai"> Chennai</label>
+                                  <label><input type="checkbox" value="N/A">N/A</label>
+                            </div>
+                        </div>
+                        <div class="filter-item">
+                            <div class="filter-dropdown custom-box" id="deptBox">
+                                <span id="deptText">Department</span>
+                                <img src="emp-images/iconify-dropdown.svg" class="dropdown-icon">
+                            </div>
+
+                            <div class="multi-dropdown" id="deptDropdown" style="display:none;">
+                                <label><input type="checkbox" value="CSE"> CSE</label>
+                                <label><input type="checkbox" value="Product Engineering"> Product Engg</label>
+                                <label><input type="checkbox" value="N/A">N/A</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-right">
+
+                        <button class="reset-btn" disabled>Reset</button>
+
+                        <button class="apply-btn" disabled>Apply</button>
+
+                    </div>
+
+                </div>
+                <div class="action-row">
+
+                    <div class="action-left">
+
+                        <img src="emp-images/arrow-turn left -down.svg" class="action-icon">
+
+                        <button class="delete-btn" id="deleteBtn">Delete</button>
+
+                    </div>
+
+                    <div class="action-right">
+
+                        <img src="emp-images/table-add.svg" class="table-icon">
+
+                    </div>
+
+                </div>
+
+                <div class="table-container">
+
+                    <table class="employee-table">
+
+                        <thead>
+                            <tr>
+
+                                <th class="checkbox-col">
+                                    <input type="checkbox" id="selectAll">
+                                </th>
+
+                                <th>
+                                    USER
+                                    <span class="sort-arrows" data-sort="name">
+                                        <span class="arrow-asc">&#9650</span>
+                                        <span class="arrow-desc">&#9660</span>
+                                    </span>
+                                </th>
+
+                                <th>
+                                    LOCATION
+                                    <span class="sort-arrows" data-sort="location">
+                                        <span class="arrow-asc">&#9650</span>
+                                        <span class="arrow-desc">&#9660</span>
+                                    </span>
+                                </th>
+
+                                <th>
+                                    DEPARTMENT
+                                    <span class="sort-arrows" data-sort="department">
+                                        <span class="arrow-asc">&#9650</span>
+                                        <span class="arrow-desc">&#9660</span>
+                                    </span>
+                                </th>
+
+                                <th>
+                                    ROLE
+                                    <span class="sort-arrows" data-sort="role">
+                                        <span class="arrow-asc">&#9650</span>
+                                        <span class="arrow-desc">&#9660</span>
+                                    </span>
+                                </th>
+
+                                <th>
+                                    EMP NO
+                                    <span class="sort-arrows" data-sort="empNo">
+                                        <span class="arrow-asc">&#9650</span>
+                                        <span class="arrow-desc">&#9660</span>
+                                    </span>
+                                </th>
+
+                                <th>
+                                    STATUS
+                                    <span class="sort-arrows" data-sort="status">
+                                        <span class="arrow-asc">&#9650</span>
+                                        <span class="arrow-desc">&#9660</span>
+                                    </span>
+                                </th>
+
+                                <th>
+                                    JOIN DT
+                                    <span class="sort-arrows" data-sort="joinDate">
+                                        <span class="arrow-asc">&#9650</span>
+                                        <span class="arrow-desc">&#9660</span>
+                                    </span>
+                                </th>
+
+                                <th class="menu-col">
+                                    <img src="emp-images/dots.webp" class="menu-dots">
+
+                                </th>
+
+                            </tr>
+                        </thead>
+                        <tbody id="employeeTableBody">
+                        </tbody>
+                    </table>
+                </div>
+                <div id="popup" class="popup" style="display:none;">
+                    <div class="popup-content">
+                        <div class="popup-header">
+                            <h2 id="formTitler">Add Employee</h2>
+                            <div class="closing-cross-icon">
+                                <img src="emp-images/cross.png" id="closeIcon" class="close-icon" alt="close">
+                            </div>
+                        </div>
+
+                        <form id="employeeForm" class="form-container">
+
+                            <label>Upload image:</label>
+                            <input type="file" id="image">
+
+                            <span id="imageError" class="star-styling"></span>
+
+                            <label >Employee ID <span class="star"> *</span></label>
+                            <input type="text" id="empNo" placeholder="Enter your EmpID" disabled>
+                            <span id="empNoDuplicateError" class="star-styling"></span>
+                            </span>
+
+                            <label>First Name <span class="star">*</span></label>
+                            <input type="text" id="name" placeholder="Enter your name">
+                            <span id="nameError" class="star-styling"></span>
+
+                            <label>Last Name <span class="star">*</span></label>
+                            <input type="text" id="lastname" placeholder="Enter your name">
+                            <span id="lastnameError" class="star-styling"></span>
+
+                            <label>Email address <span class="star">*</span></label>
+                            <input type="email" id="email" placeholder="Enter your email">
+                            <span id="emailError" class="star-styling"></span>
+
+
+                            <label>Location</label>
+                            <select id="location">
+                                <option value="" disabled selected>--select location--</option>
+                                <option>Hyderabad</option>
+                                <option>Chennai</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <div class="add-new-box" id="locationAddBox" style="display:none;">
+                                <input type="text" id="locationNewValue" placeholder="Enter new location">
+                                <button type="button" class="add-new-btn" id="addLocationBtn">+</button>
+                            </div>
+
+                            <label>Department</label>
+                            <select id="department">
+                                <option value="" disabled selected>--select department--</option>
+                                <option value="CSE">CSE</option>
+                                <option value="Product Engg">Product Engg</option>
+                                <option value="mech">mech</option>
+                                <option value="Other">Other</option>
+
+                            </select>
+                            <div class="add-new-box" id="deptAddBox" style="display:none;">
+                                <input type="text" id="deptNewValue" placeholder="Enter new department">
+                                <button type="button" class="add-new-btn" id="addDeptBtn">+</button>
+                            </div>
+
+                            <label>Role</label>
+                            <select id="role">
+                                <option value="" disabled selected>--select role--</option>
+                                <option value="HR">HR</option>
+                                <option value="Developer">Developer</option>
+                                <option value="system desiner">system desiner</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <div class="add-new-box" id="roleAddBox" style="display:none;">
+                                <input type="text" id="roleNewValue" placeholder="Enter new role">
+                                <button type="button" class="add-new-btn" id="addRoleBtn">+</button>
+                            </div>
+
+
+
+                            <label>Status</label>
+                            <select id="status">
+                                <option value="" disabled selected>--select status--</option>
+                                <option>Active</option>
+                                <option>Inactive</option>
+                            </select>
+
+                            <label>Date <span class="star">*</span></label>
+                            <input type="date" id="joinDate">
+                            <span id="dateError" class="star-styling"></span>
+
+
+                            <div class="form-buttons">
+                                <button type="button" id="cancelBtn">Cancel</button>
+                                <button type="submit" id="saveBtn" disabled>Save</button>
+                            </div>
+
+
+                        </form>
+
+                    </div>
+                </div>
+
+            </div>
+            <div id="deleteModal" class="modal">
+                <div class="modal-box">
+
+                    <h2></h2>
+                    <p id="deleteText">Do you really want to delete this employee.This process cannot be undone</p>
+
+                    <div class="buttons">
+                        <button id="cancelDelete" class="cancel">Cancel</button>
+                        <button id="confirmDelete" class="delete">Delete</button>
+                    </div>
+
+                </div>
+            </div>
+            <div id="viewPopup" class="view-popup">
+
+
+                <img src="emp-images/cross.png" id="closeBtn" class="close-btn" />
+
+                <div class="view-container">
+
+
+                    <div class="view-image">
+                        <img id="viewImage" src="profile.png" class="profile-img" />
+                    </div>
+
+                    <div class="view-content">
+                        <div class="row">
+                            <span class="label">Employee ID: <span class="star">*</span></span>
+                            <span id="viewEmpNo" class="value"></span>
+                        </div>
+
+                        <div class="row">
+                            <span class="label">FirstName: <span class="star">*</span></span>
+                            <span id="viewName" class="value"></span>
+                        </div>
+                        <div class="row">
+                            <span class="label">LastName: <span class="star">*</span></span>
+                            <span id="viewlastName" class="value"></span>
+                        </div>
+
+                        <div class="row">
+                            <span class="label">Email: <span class="star">*</span></span>
+                            <span id="viewEmail" class="value"></span>
+                        </div>
+
+                        <div class="row">
+                            <span class="label">Location:</span>
+                            <span id="viewLocation" class="value"></span>
+                        </div>
+
+                        <div class="row">
+                            <span class="label">Department:</span>
+                            <span id="viewDept" class="value"></span>
+                        </div>
+                        <div class="row">
+                            <span class="label">Role:</span>
+                            <span id="viewRole" class="value"></span>`
+                        </div>
+
+                        <div class="row">
+                            <span class="label">Status:</span>
+                            <span id="viewStatus" class="value"></span>
+                        </div>
+
+                        <div class="row">
+                            <span class="label">Join Date: <span class="star">*</span></span>
+                            <span id="viewDate" class="value"></span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+            <div id="confirmPopup" class="confirm-popup" style="display:none;">
+                <div class="confirm-box">
+                    <div class="formclose-section">
+                        <span id="formclose" class="formclose">&times;</span>
+                    </div>
+                    <h2>Confirm Form Exit?</h2>
+                    <button id="confirmYes">Yes</button>
+                    <button id="confirmNo">No</button>
+                </div>
+            </div>
+
+            <div id="deletepop" class="delete-popup" style="display:none;">
+                <div class="delete-box">
+                    <p>Are you sure to delete tis employee.This process cant be undone ?</p>
+                    <button id="deleteYes">Delete</button>
+                    <button id="deleteNo">Cancel</button>
+                </div>
+            </div>
+            <div id="toast" class="toast"></div>
+
+            <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,119 @@
+                                Initial Review Feedback of Task3(1/4/2026)
+
+1)Put validation for required fields
+2)Required field should be gone when we close form .
+3)image in the form should accept only image formats.
+4Add dropdowns for roles
+5)Put cross icon on add employee form.
+6)Save employee should be disabled until form is filled.
+7)Filter icon should be changed in filter area
+8)in sidebar remove checkbox and also arrow icon should move to last
+9)in table ,view popup should be attractive and background should be blur
+10)apply and rest button should show on screen but make it disable when checkboxes  are selected it should be unabled.
+11)In filter area status,depatment,location dropdown should be closed when touches on screen
+12)delete button should change its colour after performing its functionality .
+13)Mae delete as popup not alert.
+14)edit form position should be middle .
+15)Alert msg when save employee is clicked
+
+
+
+                                    2nd reviw Feedback(2/4/2026)
+    
+1)filter are checkboxes should be changed
+2) form should be implemented
+3)delete button colour should be changed after deleting
+4)Filter icon change
+5)position of edit form should change
+6)view form changes make screen blur.
+7)Add null if no details found
+8)arrow icon should be changed
+9)get alert msg when we click on save employee button
+10)Get popup when we click cancel in form
+
+
+  
+                                       3rd reviw Feedback(2/4/2026)
+1)For name required field should be 20character length.
+2)empID length should be 8
+3)alert for form closing.
+4)In delete make it popup instead of alert
+5)In view field arrows should be left and put * mark for email.
+6)Already exited data should show immendiatly as existed instead of clicking on save button.
+7)Reduce fontsize for dropdown boxes
+8)in view form arrangement should be order wise .
+9)star icon should be left side.
+10)In Edit form make empno disable
+11)email should accept @gmail.com also.
+12)Recheck if apply and rest buttons working properly.
+13)Get popup for delete in menu-dots
+14)put cursor for all sidebar and actional elements
+15)on hover of data we need to get small tootip
+16)sidebar moving arrow.
+17) For view box reduce its size .
+
+
+                                4th review FeedBack(3/4/2026)
+
+1)Sorting should be removed ,should comes original when we double click on icon
+2)Change cross icon in add employee form
+3)Put starts for validation items in red colour
+4)change code functionality for render table
+5)EmpID field validation is not working properly
+6)Length for employee name and id should showin text
+7)Email address should be @gmail.com or @gmail.in should not be @ only
+8) Name label changed to First Name (text).
+9)status ,location and department should be closed when click on another dropdown also.
+
+                              5th review(6/4/2026)
+
+1)Make edit form work properly ,disabling button not working properly.
+2)should remove star in text msg for validity message.
+2)reduce or change icon cross
+3)view should  should work properly after refresh .
+4)Remove space between Last and name in lastname feild.
+5)Reduce boarder radius for view box.
+
+
+                               6th Review(6/4/20026)
+
+1)background after opening view box should not scroll
+2)make edit form work properly.
+
+                                7th review(7/4/2026)
+1)Change popup for delete in view
+2)change icon sizes
+3)change reduce opacity for apply button
+
+                          
+                           10/4/2026-Review Feedback
+1)Make seperate typescript for storage and logic 
+2)Remove any for interface module.
+                          
+                          
+                          14/4/2026 - Review FeedBack
+
+1)Reduce opacity of apply button.
+2)put cursor pointer for closeicon in add form and applyform button.
+3)Stop background scroll for all popups.
+4)glitch in alpha filterbox section
+5)Stop UI scrolling.
+6)Make only table body scroll remaing all sticky.
+7)change function name in typescript
+8)remove default data in local storage.
+                          
+
+
+TASK IMPLEMENTATIONS:
+1)Make export button disable when no data found in table
+2)EmpID should not take from user it should be generated automatically.
+3)Change image in render table  if user haven't given image in form.
+4)In filter section ,for drop downs mention no. of availability in braces
+5)In add employee form ,for roles and department fields add option should be implemented .If already data exists show already found .
+6)change local storage to json.
+7)Add N/A value also in dropdown to get all N/A data from table
+ 8)Make proper working of space tab in name field in employee form.
+         22/4/2026 TASK UPDATES
+
+ 1)Change count in dropdown of filter section in such a way ,count should be based on rendr table.
+ 2)make that checkbox option disabled when count is zero.

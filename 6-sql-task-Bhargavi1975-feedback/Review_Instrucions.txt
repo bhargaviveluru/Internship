@@ -1,0 +1,16 @@
+                     Task-6:    20th May 2026
+1)Include equals to operator in required places
+2)Changing naming convensions.
+ 
+                               Task-6: 21th May 2026
+1)Write code according to the SQL standards.
+2)Learn difference between concat and + operator .
+3)In how many ways alias can be written
+4)In how many ways Like operator can be written
+5)What is the return type of avg
+6)how len functions works for same value also alternative for len
+7)Consider salary as monthly not yearly.
+                       Task-6:22nd May 2026
+1)Changed 41st query .
+
+ 

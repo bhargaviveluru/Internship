@@ -1,0 +1,148 @@
+.main-content {
+    padding: 0px 15px; 
+}
+
+.page-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.25rem;
+    padding:1.6875rem 0;
+}
+
+.breadcrumb {
+    font-size: 0.875rem;
+    font-weight: 550;
+    color: #777;
+}
+
+.roles-subtitle {
+    font-size: 0.8125rem;
+    color: #b4babf;
+    margin-top: 0.75rem;
+    font-weight: 300;
+}
+
+
+.add-btn {
+    background: #e65b5b;
+    color: white;
+    border: none;
+    padding: 0.625rem 1rem;
+    border-radius: 0.375rem;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    cursor: pointer;
+}
+
+.page-title {
+    font-size: 1.0625rem;
+    margin-bottom: 0.75rem;
+    color: #4a4747;
+    margin-top: 0.25rem;
+}
+
+.page-desc {
+    font-size: 0.8125rem;
+    color: #777;
+    margin-bottom: 1.25rem;
+    line-height: 1.6;
+}
+
+.employees-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.75rem;
+}
+
+.emp-card {
+    background: white;
+    border: 0.0625rem solid #b9b2b2;
+    border-radius: 0.625rem;
+    padding: 0.625rem 1.25rem 1.125rem 1.25rem;
+    box-shadow: 0px 0.125rem 0.5rem rgba(0, 0, 0, 0.05);
+}
+
+.emp-header {
+    display: flex;
+    align-items: center;
+    gap:0.625rem;
+    margin-bottom: 0.9375rem;
+}
+
+.emp-img {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+}
+
+.role {
+    font-size: 0.75rem;
+    color: #777;
+    margin-top: 0.125rem;
+}
+
+
+.emp-header .emp-header-h4 {
+    margin-bottom: 0.125rem;
+    font-size: 1.0625rem;
+    color: #565353;
+    font-weight: 500;
+}
+
+.emp-header .role {
+    margin-top: 0;
+}
+
+.emp-info {
+    margin-bottom: 0.625rem;
+}
+
+.info-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.8125rem;
+    margin-bottom: 0.375rem;
+    color: #555;
+    
+}
+
+
+.view-link {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.8125rem;
+    color: #777;
+    cursor: pointer;
+}
+
+
+.greatericon {
+
+    width: 0.625rem;
+    height: 0.625rem;
+    margin-left: 0.3125rem;
+    margin-right: 0.3125rem;
+    vertical-align: middle;
+    opacity: 0.6;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

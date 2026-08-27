@@ -1,0 +1,606 @@
+[
+  {
+    "RoleName": "Software Developer",
+    "Department": "IT",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Senior Developer",
+    "Department": "IT",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "QA Engineer",
+    "Department": "IT",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "DevOps Engineer",
+    "Department": "IT",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Tech Lead",
+    "Department": "IT",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Executive",
+    "Department": "HR",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Manager",
+    "Department": "HR",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Recruiter",
+    "Department": "HR",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Analyst",
+    "Department": "HR",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Coordinator",
+    "Department": "HR",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Accountant",
+    "Department": "Finance",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Analyst",
+    "Department": "Finance",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Auditor",
+    "Department": "Finance",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Manager",
+    "Department": "Finance",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Billing Executive",
+    "Department": "Finance",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Executive",
+    "Department": "Sales",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Manager",
+    "Department": "Sales",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Business Analyst",
+    "Department": "Sales",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Area Manager",
+    "Department": "Sales",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Coordinator",
+    "Department": "Sales",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Engineer",
+    "Department": "Support",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Customer Support",
+    "Department": "Support",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Technical Support",
+    "Department": "Support",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Helpdesk Executive",
+    "Department": "Support",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Manager",
+    "Department": "Support",
+    "Location": "Hyderabad",
+    "Description": ""
+  },
+
+  {
+    "RoleName": "Software Developer",
+    "Department": "IT",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Senior Developer",
+    "Department": "IT",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "QA Engineer",
+    "Department": "IT",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "DevOps Engineer",
+    "Department": "IT",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Tech Lead",
+    "Department": "IT",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Executive",
+    "Department": "HR",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Manager",
+    "Department": "HR",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Recruiter",
+    "Department": "HR",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Analyst",
+    "Department": "HR",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Coordinator",
+    "Department": "HR",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Accountant",
+    "Department": "Finance",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Analyst",
+    "Department": "Finance",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Auditor",
+    "Department": "Finance",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Manager",
+    "Department": "Finance",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Billing Executive",
+    "Department": "Finance",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Executive",
+    "Department": "Marketing",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Manager",
+    "Department": "Marketing",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Business Analyst",
+    "Department": "Marketing",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Area Manager",
+    "Department": "Marketing",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Coordinator",
+    "Department": "Marketing",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Engineer",
+    "Department": "Operations",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Customer Support",
+    "Department": "Operations",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Technical Support",
+    "Department": "Operations",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Helpdesk Executive",
+    "Department": "Operations",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Manager",
+    "Department": "Operations",
+    "Location": "Bangalore",
+    "Description": ""
+  },
+
+  {
+    "RoleName": "Software Developer",
+    "Department": "IT",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Senior Developer",
+    "Department": "IT",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "QA Engineer",
+    "Department": "IT",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "DevOps Engineer",
+    "Department": "IT",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Tech Lead",
+    "Department": "IT",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Executive",
+    "Department": "HR",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Manager",
+    "Department": "HR",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Recruiter",
+    "Department": "HR",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Analyst",
+    "Department": "HR",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Coordinator",
+    "Department": "HR",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Accountant",
+    "Department": "Finance",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Analyst",
+    "Department": "Finance",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Auditor",
+    "Department": "Finance",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Manager",
+    "Department": "Finance",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Billing Executive",
+    "Department": "Finance",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Executive",
+    "Department": "Sales",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Manager",
+    "Department": "Sales",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Business Analyst",
+    "Department": "Sales",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Area Manager",
+    "Department": "Sales",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Coordinator",
+    "Department": "Sales",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Engineer",
+    "Department": "Support",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Customer Support",
+    "Department": "Support",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Technical Support",
+    "Department": "Support",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Helpdesk Executive",
+    "Department": "Support",
+    "Location": "Chennai",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Manager",
+    "Department": "Support",
+    "Location": "Chennai",
+    "Description": ""
+  },
+
+  {
+    "RoleName": "Software Developer",
+    "Department": "IT",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Senior Developer",
+    "Department": "IT",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "QA Engineer",
+    "Department": "IT",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "DevOps Engineer",
+    "Department": "IT",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Tech Lead",
+    "Department": "IT",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Executive",
+    "Department": "HR",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Manager",
+    "Department": "HR",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Recruiter",
+    "Department": "HR",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Analyst",
+    "Department": "HR",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "HR Coordinator",
+    "Department": "HR",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Accountant",
+    "Department": "Finance",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Analyst",
+    "Department": "Finance",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Auditor",
+    "Department": "Finance",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Finance Manager",
+    "Department": "Finance",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Billing Executive",
+    "Department": "Finance",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Executive",
+    "Department": "Sales",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Manager",
+    "Department": "Sales",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Business Analyst",
+    "Department": "Sales",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Area Manager",
+    "Department": "Sales",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Sales Coordinator",
+    "Department": "Sales",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Engineer",
+    "Department": "Support",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Customer Support",
+    "Department": "Support",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Technical Support",
+    "Department": "Support",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Helpdesk Executive",
+    "Department": "Support",
+    "Location": "Pune",
+    "Description": ""
+  },
+  {
+    "RoleName": "Support Manager",
+    "Department": "Support",
+    "Location": "Pune",
+    "Description": ""
+  }
+]
+
